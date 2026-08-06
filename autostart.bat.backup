@@ -1,0 +1,6 @@
+@echo off
+REM wait for network
+timeout /t 90 /nobreak
+
+cd /d C:\Users\USER\workspaces\claude-code-mastery
+start "" powershell.exe -NoExit -Command "claude remote-control --name 'HomePC'"
